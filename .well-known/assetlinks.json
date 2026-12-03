@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mano22086.twa",
+        "sha256_cert_fingerprints": ["FD:EB:4D:5F:03:B6:28:B8:06:FF:B2:66:5E:64:0B:60:93:47:00:65:04:9D:72:6C:90:A0:E0:89:BE:C5:47:99"]
+      }
+    }]
